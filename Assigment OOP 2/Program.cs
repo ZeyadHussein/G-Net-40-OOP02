@@ -72,10 +72,91 @@
 
             // b) No.Because static methods cannot access instance (non-static) members directly.
             #endregion
+            #endregion
+            #region Part 02 : Practical (Extending the Movie Ticket Booking System)
+            /*
+             Practical (Extending the Movie Ticket Booking System)
 
+             
+             */
+
+
+            //Console.WriteLine("=========== Ticket Booking ===========\n");
+
+            //Cinema cinema = new Cinema();
+
+            //for (int i = 0; i < 3; i++)
+            //{
+            //    Console.WriteLine($"Enter data for Ticket {i + 1}:");
+
+            //    Console.Write("Movie Name: ");
+            //    string name = Console.ReadLine();
+
+            //    Console.Write("Ticket Type (0=Standard, 1=VIP, 2=IMAX): ");
+            //    TicketType type = (TicketType)int.Parse(Console.ReadLine());
+
+            //    Console.Write("Seat Row (A-Z): ");
+            //    string rowInput = Console.ReadLine();
+
+            //    Console.Write("Seat Number: ");
+            //    int seatNum = int.Parse(Console.ReadLine());
+
+            //    Console.Write("Price: ");
+            //    double price = double.Parse(Console.ReadLine());
+            //    int row = char.ToUpper(rowInput[0]) - 'A' + 1;
+
+            //    SeatLocation seat = new SeatLocation(row, seatNum);
+            //    Ticket ticket = new Ticket(name, type, seat, price);
+
+            //    cinema.AddTicket(ticket);
+
+            //    Console.WriteLine();
+            //}
+
+            //Console.WriteLine("=========== All Tickets ===========\n");
+
+            //for (int i = 0; i < 3; i++)
+            //{
+            //    var t = cinema[i];
+
+            //    if (t != null)
+            //    {
+            //        Console.WriteLine(
+            //            $"Ticket #{t.TicketId} | {t.MovieName} | {t.Type} | " +
+            //            $"Seat: {((char)(t.Seat.Row + 64))}-{t.Seat.SeatNumber} | " +
+            //            $"Price: {t.Price} EGP | After Tax: {t.PriceAfterTax} EGP");
+            //    }
+            //}
+
+            //Console.WriteLine("\n=========== Search by Movie ===========");
+
+            //Console.Write("\nEnter movie name to search: ");
+            //string search = Console.ReadLine();
+
+            //var found = cinema.GetMovieByName(search);
+
+            //if (found != null)
+            //{
+            //    Console.WriteLine(
+            //        $"Found: Ticket #{found.TicketId} | {found.MovieName} | {found.Type} | " +
+            //        $"Seat: {((char)(found.Seat.Row + 64))}-{found.Seat.SeatNumber} | " +
+            //        $"Price: {found.Price} EGP");
+            //}
+            //else
+            //{
+            //    Console.WriteLine("Movie not found.");
+            //}
+
+            //Console.WriteLine("\n=========== Statistics ===========");
+            //Console.WriteLine($"Total Tickets Sold: {Ticket.GetTotalTicketsSold()}");
+
+            //Console.WriteLine("\nBooking Reference 1: " + BookingHelper.GenerateBookingReference());
+            //Console.WriteLine("Booking Reference 2: " + BookingHelper.GenerateBookingReference());
+
+            //double discount = BookingHelper.CalcGroupDiscount(5, 80);
+            //Console.WriteLine($"\nGroup Discount (5 tickets × 80 EGP): {discount} EGP (10% off applied)");
 
             #endregion
-
         }
     }
 }
