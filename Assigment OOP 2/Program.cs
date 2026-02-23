@@ -25,7 +25,7 @@
             // c) Public fields allow direct modification from outside the class.This can lead to invalid data and makes the class harder to maintain.
             #endregion
 
-            #region Q2
+            #region Question 2
             /*
             Q2:
             What is the difference between a field and a property in C#?
@@ -45,7 +45,21 @@
             // The following class must be declared outside of Main method.
             //the code example is in Rectangle.cs file in the same project.
             #endregion
+            #region Q3
+            /*
+            Q3:
+            a) What is this[int index] called?
+            b) What happens if register[10] = "Ali"?
+            c) Can a class have more than one indexer?
+            */
 
+            // a) It is called an Indexer.It allows object access like an array.
+
+            // b) If index 10 is out of range, it throws IndexOutOfRangeException. Make it safer by checking bounds inside get and set.
+
+            // c) Yes.Example: one indexer by int index, another by string key.
+
+            #endregion
 
 
             #endregion
