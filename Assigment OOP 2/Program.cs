@@ -25,6 +25,28 @@
             // c) Public fields allow direct modification from outside the class.This can lead to invalid data and makes the class harder to maintain.
             #endregion
 
+            #region Q2
+            /*
+            Q2:
+            What is the difference between a field and a property in C#?
+            Can a property contain logic?
+            Give an example of a read-only property that returns a calculated value.
+            */
+
+            // Field:
+            // A variable declared inside a class.
+
+            // Property:
+            // A member that provides controlled access to a field.
+
+            // Yes, a property can contain logic in get and set.
+
+            // Example of read-only calculated property:
+            // The following class must be declared outside of Main method.
+            //the code example is in Rectangle.cs file in the same project.
+            #endregion
+
+
 
             #endregion
 
