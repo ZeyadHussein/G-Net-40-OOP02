@@ -45,7 +45,7 @@
             // The following class must be declared outside of Main method.
             //the code example is in Rectangle.cs file in the same project.
             #endregion
-            #region Q3
+            #region Question 3
             /*
             Q3:
             a) What is this[int index] called?
@@ -59,6 +59,18 @@
 
             // c) Yes.Example: one indexer by int index, another by string key.
 
+            #endregion
+            #region Question 4: Consider the following code and answer the questions below
+
+            /*
+            Q4:
+            a) What does static mean on TotalOrders?
+            b) Can a static method access Item field directly?
+            */
+
+            // a) static means the field belongs to the class, not to objects. It is shared between all instances.
+
+            // b) No.Because static methods cannot access instance (non-static) members directly.
             #endregion
 
 
